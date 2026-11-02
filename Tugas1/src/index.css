@@ -1,0 +1,309 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f6f8;
+  color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.judul-halaman {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+h1 {
+  color: #1b365d;
+  font-size: 28px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.judul-halaman p,
+.catatan {
+  color: #666;
+  font-size: 14px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 21px;
+  border-bottom: 2px solid #e1e4e8;
+  padding-bottom: 8px;
+  margin: 0 0 18px;
+}
+
+h3 {
+  color: #1b365d;
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+.catatan {
+  margin-bottom: 14px;
+}
+
+/* Profil mahasiswa */
+.kartu-profil {
+  max-width: 450px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 10%);
+}
+
+.baris-profil {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.baris-profil p {
+  margin: 2px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.baris-profil h3 {
+  margin-bottom: 4px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  flex: 0 0 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #e8eef5;
+  color: #1b365d;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bagian-status {
+  margin-top: 16px;
+  border-top: 1px solid #e1e4e8;
+  padding-top: 10px;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.aktif {
+  background: #d4edda;
+  color: #155724;
+}
+
+.lainnya {
+  background: #fff3cd;
+  color: #856404;
+}
+
+/* Badge keahlian */
+.daftar-skill {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge-skill {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Daftar mata kuliah */
+.daftar-matkul,
+.daftar-teknologi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.daftar-matkul {
+  display: grid;
+  gap: 12px;
+}
+
+.item-matkul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px;
+  background: #fff;
+  border-left: 5px solid #1b365d;
+  border-radius: 4px;
+}
+
+.nama-matkul {
+  margin: 0 0 4px;
+}
+
+.nama-matkul strong {
+  color: #1b365d;
+}
+
+.jadwal-matkul {
+  color: #777;
+  font-size: 12px;
+  margin: 0;
+}
+
+.badge-sks {
+  flex-shrink: 0;
+  white-space: nowrap;
+  background: #e1e4e8;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+/* Portofolio */
+.daftar-proyek {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.kartu-proyek {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.label-contoh {
+  align-self: flex-start;
+  font-size: 11px;
+  color: #666;
+  background: #f0f2f5;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.kartu-proyek p {
+  color: #555;
+  font-size: 14px;
+}
+
+.daftar-teknologi {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.daftar-teknologi li {
+  font-size: 12px;
+  color: #1b365d;
+  background: #e8eef5;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+
+/* Tombol */
+button,
+.tombol-repo {
+  font: inherit;
+  font-size: 14px;
+  background: #1b365d;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.tombol-repo {
+  align-self: flex-start;
+  margin-top: auto;
+  text-decoration: none;
+}
+
+button:hover,
+.tombol-repo:hover {
+  background: #294e7c;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #77a5d8;
+  outline-offset: 3px;
+}
+
+.area-tombol {
+  text-align: center;
+  margin: 32px 0;
+}
+
+footer {
+  text-align: center;
+  border-top: 1px solid #d0d7de;
+  padding-top: 20px;
+  color: #666;
+  font-size: 13px;
+}
+
+/* Layar kecil */
+@media (max-width: 600px) {
+  .container {
+    margin: 24px auto;
+    padding: 0 16px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .daftar-proyek {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,59 @@
+/* Mempermudah pengaturan ukuran elemen */
+* {
+  box-sizing: border-box;
+}
+
+/* Gaya dasar seluruh halaman */
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: #f4f6f8;
+  color: #333333;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Tempat aplikasi React ditampilkan */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Ukuran judul */
+h1 {
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-size: 21px;
+  line-height: 1.4;
+}
+
+/* Gambar mengikuti ruang yang tersedia */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Tombol mengikuti jenis huruf halaman */
+button {
+  font-family: inherit;
+}
+
+/* Penanda fokus saat menggunakan keyboard */
+button:focus-visible {
+  outline: 3px solid #77a5d8;
+  outline-offset: 3px;
+}
+
+/* Penyesuaian untuk layar kecil */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+}
