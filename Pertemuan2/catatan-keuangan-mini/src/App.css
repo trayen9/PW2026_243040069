@@ -1,0 +1,259 @@
+/* Pengaturan dasar */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f6fa;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #1b365d;
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+
+.header p {
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+.header span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Ringkasan saldo */
+.ringkasan-keuangan {
+  margin-bottom: 25px;
+}
+
+.saldo-card {
+  background-color: #1b365d;
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.saldo-card p {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.saldo-card h2 {
+  font-size: 32px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ringkasan-detail {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.info-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.info-card p {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.info-card h3 {
+  font-size: 20px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Warna nominal */
+.warna-hijau {
+  color: #16a34a;
+}
+
+.warna-merah {
+  color: #dc2626;
+}
+
+/* Kartu utama */
+.kartu {
+  background: white;
+  padding: 25px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.kartu h2 {
+  color: #1b365d;
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Formulir transaksi */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 7px;
+  font-size: 14px;
+  background: white;
+  color: #1f2937;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #1b365d;
+  outline: none;
+}
+
+.btn-simpan {
+  width: 100%;
+  padding: 13px;
+  background-color: #1b365d;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-simpan:hover {
+  background-color: #284d80;
+}
+
+.btn-simpan:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.pesan-error {
+  color: #dc2626;
+  font-size: 13px;
+}
+
+/* Daftar transaksi */
+.jumlah-transaksi {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.daftar-transaksi {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.transaksi-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-transaksi {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.detail-transaksi strong {
+  font-size: 15px;
+}
+
+.jenis-transaksi {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.nominal {
+  font-size: 15px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.btn-hapus {
+  padding: 8px 12px;
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-hapus:hover {
+  background-color: #b91c1c;
+}
+
+/* Pesan jika transaksi kosong */
+.pesan-kosong {
+  padding: 25px;
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+  }
+
+  .ringkasan-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .transaksi-item {
+    flex-wrap: wrap;
+  }
+
+  .nominal {
+    margin-left: auto;
+  }
+
+  .saldo-card h2 {
+    font-size: 25px;
+  }
+}
