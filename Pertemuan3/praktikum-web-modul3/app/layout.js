@@ -1,0 +1,3 @@
+import Navbar from '@/components/Navbar';import './globals.css';
+export const metadata={title:'BacaKampus',description:'Praktikum Web Modul 3'};
+export default function RootLayout({children}){return <html lang="id"><body className="min-h-screen flex flex-col"><Navbar/><main className="max-w-5xl w-full mx-auto p-6 flex-1">{children}</main><footer className="bg-white border-t border-slate-200 p-5 text-center text-sm">BacaKampus © 2026 — Modul 3 Praktikum Web</footer></body></html>}

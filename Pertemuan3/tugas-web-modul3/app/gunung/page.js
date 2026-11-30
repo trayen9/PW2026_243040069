@@ -1,0 +1,1 @@
+import {daftar} from '@/data/gunung';import FilterGunung from '@/components/FilterGunung';export default function Katalog(){return <div className="space-y-4"><h1 className="text-2xl font-bold">Katalog Gunung</h1><p>Pilih kategori atau buka detail.</p><FilterGunung daftar={daftar}/></div>}

@@ -1,0 +1,1 @@
+export default function KatalogLayout({children}){return <section className="space-y-6"><div className="bg-slate-100 border border-slate-300 rounded-xl p-4 text-sm">Info Peminjaman — Maksimal 3 buku selama 7 hari kerja dengan menunjukkan KTM aktif.</div>{children}</section>}

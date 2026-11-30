@@ -1,0 +1,1 @@
+export default function KatalogLayout({children}){return <section className="space-y-6"><div className="bg-slate-100 border border-slate-300 rounded-xl p-4 text-sm">Info Pendakian — Selalu periksa status jalur dan aturan pengelola sebelum mendaki.</div>{children}</section>}

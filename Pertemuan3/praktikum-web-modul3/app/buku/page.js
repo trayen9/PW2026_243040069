@@ -1,0 +1,1 @@
+import {daftar} from '@/data/buku';import FilterBuku from '@/components/FilterBuku';export default function Katalog(){return <div className="space-y-4"><h1 className="text-2xl font-bold">Katalog Buku</h1><p>Pilih kategori atau buka detail.</p><FilterBuku daftar={daftar}/></div>}
